@@ -23,11 +23,7 @@ Digital Financial Inclusion and Urban-Rural Income Gap in Hebei Province
 
 ·data_cleaning.py: 数据清洗与面板结构处理
 
-·panel_regression.py: 双向固定效应与IV-2SLS估计
-
-·threshold_test.py: Hansen门槛效应检验
-
-·results/: 回归结果表与可视化图表
+·panel_regression.py: 双向固定效应与IV-2SLS估计，Hansen门槛效应检验
 
 数据来源
 
